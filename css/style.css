@@ -1,0 +1,50 @@
+.b_color{
+    font-style: italic;
+}
+
+.i_shadow{
+    box-shadow : 5px 8px 5px 8px green;
+}
+
+.t_ailgn{
+    box-shadow: 5px 2px 2px red;
+    filter:drop-shadow(3px 4px 7px red);
+}
+.t_shadow{
+    box-shadow: 5px 2px 5px  green;
+    filter: drop-shadow(4px 5px 4px 5px yellow);
+}
+
+.t_frame{
+box-shadow: 5px 7px 5px crimson;
+border: double;
+
+}
+
+.w_space{
+    text-indent: 70px;
+    line-height: 26px;
+    font-family:cursive;
+
+}
+
+.f_weight{
+    font-weight: 100px;
+    text-indent: 70px;
+    font-family: cursive;
+    font-size:50px;
+    font-style: italic;
+    font-variant: small-caps;
+}
+
+.t_ailgn1{
+    text-align: center;
+    font-style: italic;
+    background-color: pink;
+
+}
+
+.b_color{
+    background-color: rgba(145, 225, 240, 0.904);
+
+}
