@@ -48,3 +48,108 @@ border: double;
     background-color: rgba(145, 225, 240, 0.904);
 
 }
+
+.color_b{
+    background-color: aqua;
+}
+
+.h11{
+    text-align: center;
+    font-style: italic;
+    color:black ;
+}
+
+.h11:hover{
+    font-size: 50px;
+    color:blue;
+}
+
+.h12{
+    text-align: center;
+    color: brown;
+    text-transform: capitalize;
+    text-shadow: 5px 3px 4px red;
+}
+
+.h21{
+    text-align: center;
+    font-weight: 20px;
+}
+
+.lorem_p{
+    text-transform: initial;
+
+
+}
+
+.lorem_p:hover{
+    color:red;
+    background-color: yellow;
+}
+
+.lorem_p1{
+    color:white;
+    background-color: black;
+}
+
+.nav_c{
+    text-align: center;
+}
+
+.nav_1{
+    text-align: center;
+}
+
+.bl_co{
+    background-color: aqua;
+}
+
+.t_cen{
+    align-items: center;
+    margin-left: 500px;
+}
+.fonf{
+    text-align: center;
+    text-decoration: underline;
+    text-shadow: 3px 4px 4px red;
+}
+
+.nav_2{
+    text-align: center;
+}
+
+.h111{
+    text-align: center;
+    text-shadow: 3px 4px 5px red;
+    font-style: italic;
+}
+
+.bg_b{
+    background-color: lightblue;
+}
+
+.f_align{
+    text-align: center;
+    align-items: center;
+    margin-left: 400px;
+
+}
+
+.i_center{
+    align-items: center;
+    text-align: center;
+    padding-right:100px;
+    margin-left: 400px;
+}
+
+.c_nav{
+    text-align: center;
+}
+.b_color{
+    background-color: rgb(119, 228, 56);
+}
+.b_color{
+    text-align: center;
+    text-shadow: 3px 4px 5px red;
+    font-style: italic;
+}
